@@ -48,3 +48,7 @@ On your `app/config.yml` file add this configuration and insert your Firebase AP
 redjan_ym_fcm:
     firebase_api_key: "sdadasdasdasdasd245sadas5d4a8sd2d5as4d8s"
 ```
+
+----
+
+Go to [Send Device Notifications](https://github.com/redjanym/FCMBundle/wiki/Send-Device-Notifications)
