@@ -11,3 +11,6 @@ This bundle is a wrapper and an improvement of the PHP library [sngrl/php-fireba
 **License**
 
 FCMBundle is licensed under the [MIT license](https://github.com/redjanym/FCMBundle/blob/master/LICENSE)
+
+----
+Go to [Installation](https://github.com/redjanym/FCMBundle/wiki/Installation)
