@@ -1,1 +1,1 @@
-Go to [Installation page](https://github.com/redjanym/FCMBundle/wiki/Installation)
+Go to [Installation](https://github.com/redjanym/FCMBundle/wiki/Installation)
