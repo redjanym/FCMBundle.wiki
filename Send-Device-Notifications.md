@@ -4,7 +4,7 @@
        $fcmClient = $this->getContainer()->get('redjan_ym_fcm.client');
      ```
 
-2. Create a Notification. For now FCMBundle supports only Device Notifications. Topic Notifications will be added in the future versions.
+2. Create a Device Notification.
 
      ```
          $notification = $fcmClient->createDeviceNotification(
