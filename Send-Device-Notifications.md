@@ -31,3 +31,7 @@
     ```
         $fcmClient->sendNotification($notification);
     ```
+
+----
+
+Go to [Send Topic Notifications](https://github.com/redjanym/FCMBundle/wiki/Send-Topic-Notifications)
