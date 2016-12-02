@@ -1,0 +1,1 @@
+Go to [Installation page](https://github.com/redjanym/FCMBundle/wiki/Installation)
