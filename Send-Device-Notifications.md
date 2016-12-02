@@ -1,5 +1,3 @@
-## Sending a Device Notification
-
 1. Get the FCM client from the container.
 
      ```php
