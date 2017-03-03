@@ -27,9 +27,9 @@
     ```
     You could also modify the arguments passed in the `createTopicNotification` method.
     ```php
-        $notifiaction->setTitle('string');
-        $notifiaction->setBody('text');
-        $notifiaction->setTopic('string');
+        $notification->setTitle('string');
+        $notification->setBody('text');
+        $notification->setTopic('string');
     ```
     **The only required field is the Topic Id**
 
