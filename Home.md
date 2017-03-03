@@ -6,7 +6,7 @@ This bundle's purpose is to make possible sending native notifications in mobile
 
 **Credits**
 
-This bundle is a wrapper and an improvement of the PHP library [sngrl/php-firebase-cloud-messaging](https://github.com/sngrl/php-firebase-cloud-messaging). 
+This bundle is a wrapper and an improvement of the PHP library [redjanym/php-firebase-cloud-messaging](https://github.com/redjanym/php-firebase-cloud-messaging) which is a fork of [this library](https://github.com/sngrl/php-firebase-cloud-messaging).
 
 **License**
 
