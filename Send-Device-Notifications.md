@@ -21,9 +21,9 @@
     ```
     You could also modify the arguments passed in the `createDeviceNotification` method.
     ```
-        $notifiaction->setTitle('string');
-        $notifiaction->setBody('text');
-        $notifiaction->setDeviceToken('string');
+        $notification->setTitle('string');
+        $notification->setBody('text');
+        $notification->setDeviceToken('string');
     ```
     **The only required field is the Device Token**
 
