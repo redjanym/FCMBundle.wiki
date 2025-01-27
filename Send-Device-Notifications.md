@@ -7,31 +7,24 @@
 2. Create a Device Notification.
 
      ```
-         $notification = $fcmClient->createDeviceNotification(
-             'Title of Notification', 
-             'Body of Notification', 
-             'Firebase Token of the device who will recive the notification'
-        );
-    ```
-    In case you need to send extra data or set other notification properties the Notification Entity supports a set of setters and getters like:
-    ```
-        $notification->setData($array); and $notification->getData();
-        $notification->setPriority('high'); // Excepts 2 priorities, high(default) and low
-        $notification->setIcon('name of icon located in the native mobile app');
-    ```
-    You could also modify the arguments passed in the `createDeviceNotification` method.
-    ```
-        $notification->setTitle('string');
-        $notification->setBody('text');
-        $notification->setDeviceToken('string');
-    ```
-    **The only required field is the Device Token**
+         use RedjanYm\FCM\Notification;
+         use RedjanYm\FCM\Recipient\Device;
 
+         $testToken = 'this-is-a-token';
+
+         $recipient = new Device($testToken);
+         $notification = new Notification($recipient, 'Title', 'Body', ['key' => 'value']);
+
+         $fcmClient->send($notification);
+    ```
+    In case you need to set other notification properties the Notification class supports many public properties like:
+    ```
+        $notification->priority = 'high'; // Excepts 2 priorities, high(default) and low
+        $notification->icon = 'name of icon located in the native mobile app';
+
+        // And many more
+    ```
 3. Send notification
     ```
         $fcmClient->sendNotification($notification);
     ```
-
-----
-
-Go to [Send Topic Notifications](https://github.com/redjanym/FCMBundle/wiki/Send-Topic-Notifications)
