@@ -46,7 +46,7 @@ On your `app/config.yml` file add this configuration and insert your Firebase AP
 
 ```yaml
 redjan_ym_fcm:
-    firebase_api_key: "sdadasdasdasdasd245sadas5d4a8sd2d5as4d8s"
+    service_account_file: "path/to-/your/file.json"
 ```
 
 ----
